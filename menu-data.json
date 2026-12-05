@@ -379,6 +379,7 @@
         "name": "Popcorn chicken cheddar",
         "price": "39",
         "description": "chicken popcorn (225g) și chicken stripsuri (250g)",
+        "image": "imgs/popcorn-chicken-cheddar.webp",
         "i18n": {
           "ro": {
             "name": "Popcorn chicken cheddar",
