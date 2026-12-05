@@ -376,6 +376,29 @@
         }
       },
       {
+        "name": "Popcorn chicken cheddar",
+        "price": "39",
+        "description": "chicken popcorn (225g) și chicken stripsuri (250g)",
+        "i18n": {
+          "ro": {
+            "name": "Popcorn chicken cheddar",
+            "description": "chicken popcorn (225g) și chicken stripsuri (250g)"
+          },
+          "en": {
+            "name": "Popcorn chicken cheddar",
+            "description": "popcorn chicken (225g) and chicken strips (250g)"
+          },
+          "bg": {
+            "name": "Пилешки попкорн с чедър",
+            "description": "пилешки попкорн (225g) и пилешки стрипс (250g)"
+          },
+          "tr": {
+            "name": "Cheddarlı popcorn tavuk",
+            "description": "popcorn tavuk (225g) ve tavuk strips (250g)"
+          }
+        }
+      },
+      {
         "name": "Mici la bucată (80g)",
         "price": "7",
         "i18n": {
