@@ -434,7 +434,7 @@
       "50cm": [
         {
           "name": "Pizza Casei",
-          "price": "57",
+          "price": "64",
           "description": "sos de pizza, bacon, șuncă, mozzarella, salam chorizzo, ciuperci, măsline, ardei și porumb",
           "image": "imgs/pizza-casei.png",
           "i18n": {
@@ -458,7 +458,7 @@
         },
         {
           "name": "Pizza Țărănească",
-          "price": "57",
+          "price": "64",
           "description": "sos de pizza, cârnăciori, ceapă, mozzarella, bacon, ardei și porumb",
           "image": "imgs/pizza-taraneasca.png",
           "i18n": {
@@ -482,7 +482,7 @@
         },
         {
           "name": "Pizza Kebab",
-          "price": "64",
+          "price": "71",
           "description": "sos de pizza, cartofi prăjiți, carne de pui, mozzarella, roșii și rucola",
           "image": "imgs/pizza-kebab.png",
           "i18n": {
@@ -508,7 +508,7 @@
       "30cm": [
         {
           "name": "Pizza Casei",
-          "price": "34",
+          "price": "36",
           "description": "sos de pizza, bacon, șuncă, mozzarella, salam chorizzo, ciuperci, măsline, ardei și porumb",
           "image": "imgs/pizza-casei.png",
           "i18n": {
@@ -532,7 +532,7 @@
         },
         {
           "name": "Pizza Țărănească",
-          "price": "34",
+          "price": "36",
           "description": "sos de pizza, cârnăciori, ceapă, mozzarella, bacon, ardei și porumb",
           "image": "imgs/pizza-taraneasca.png",
           "i18n": {
@@ -556,7 +556,7 @@
         },
         {
           "name": "Pizza Kebab",
-          "price": "37",
+          "price": "39",
           "description": "sos de pizza, cartofi prăjiți, carne de pui, mozzarella, roșii și rucola",
           "image": "imgs/pizza-kebab.png",
           "i18n": {
@@ -580,7 +580,7 @@
         },
         {
           "name": "Pizza Prosciutto crudo",
-          "price": "35",
+          "price": "37",
           "description": "sos de pizza, prosciutto crudo, mozzarella, rucola, roșii și parmezan",
           "image": "imgs/pizza-prosciutto-crudo.png",
           "i18n": {
@@ -604,7 +604,7 @@
         },
         {
           "name": "Pizza Chorizzo",
-          "price": "33",
+          "price": "35",
           "description": "sos de pizza, salam chorizzo și mozzarella",
           "image": "imgs/pizza-chorizzo.png",
           "i18n": {
@@ -628,7 +628,7 @@
         },
         {
           "name": "Pizza Cu ton",
-          "price": "33",
+          "price": "35",
           "description": "sos de pizza, ceapă, mozzarella, ton și porumb",
           "image": "imgs/pizza-ton.png",
           "i18n": {
@@ -652,7 +652,7 @@
         },
         {
           "name": "Pizza Margherita",
-          "price": "28",
+          "price": "30",
           "description": "sos de pizza, mozzarella",
           "i18n": {
             "ro": {
@@ -675,7 +675,7 @@
         },
         {
           "name": "Pizza Carbonara",
-          "price": "33",
+          "price": "35",
           "description": "sos alb, bacon, ou, mozzarella",
           "image": "imgs/pizza-carbonara.webp",
           "i18n": {
@@ -699,7 +699,7 @@
         },
         {
           "name": "Pizza Quattro stagioni",
-          "price": "33",
+          "price": "35",
           "description": "sos de pizza, șuncă, ton, măsline, ciuperci și mozzarella",
           "i18n": {
             "ro": {
@@ -722,7 +722,7 @@
         },
         {
           "name": "Pizza Sandwich cu pui",
-          "price": "36",
+          "price": "38",
           "description": "sos de pizza, carne de pui, mozzarella, măsline și ciuperci",
           "image": "imgs/pizza-s.png",
           "i18n": {
@@ -746,7 +746,7 @@
         },
         {
           "name": "Pizza Mortadella",
-          "price": "36",
+          "price": "38",
           "description": "sos de pizza, cremă de brânză, mozzarella, mortadella, rucola și parmezan",
           "i18n": {
             "ro": {
@@ -769,7 +769,7 @@
         },
         {
           "name": "Pizza Cremosa",
-          "price": "35",
+          "price": "37",
           "description": "sos alb, mozzarella și cremă de brânză, cu șuncă",
           "image": "imgs/pizza-cremosa.webp",
           "i18n": {
@@ -793,7 +793,7 @@
         },
         {
           "name": "Pizza Vegetală 30cm",
-          "price": "27",
+          "price": "29",
           "description": "sos de pizza, ciuperci, măsline, ardei, porumb și ceapă",
           "i18n": {
             "ro": {
@@ -816,7 +816,7 @@
         },
         {
           "name": "Pizza Focaccia",
-          "price": "14",
+          "price": "16",
           "description": "focaccia simplă",
           "i18n": {
             "ro": {
@@ -839,7 +839,7 @@
         },
         {
           "name": "Pizza Focaccia cu parmezan",
-          "price": "15",
+          "price": "17",
           "description": "focaccia cu parmezan",
           "i18n": {
             "ro": {
